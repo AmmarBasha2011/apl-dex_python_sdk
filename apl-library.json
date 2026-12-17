@@ -1,0 +1,20 @@
+{
+  "name": "dex_python_sdk",
+  "package": "dex-python-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة dex_python_sdk للغة APL",
+  "description": "مكتبة dex_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة dex.",
+  "entry": "dex_python_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dex-python-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dex_python_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dex_python_sdk"
+}
